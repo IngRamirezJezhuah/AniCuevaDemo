@@ -32,7 +32,7 @@ class StreamHubApp extends StatelessWidget {
     final currentUser = context.watch<AuthController>().currentUser;
 
     return MaterialApp(
-      title: 'StreamHub MVC',
+      title: 'ANICUEVA MVC',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
       home: currentUser == null ? const LoginView() : const HomeView(),
